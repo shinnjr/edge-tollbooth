@@ -1,0 +1,14 @@
+{
+  "name": "edge-tollbooth",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency Cloudflare Worker HTTP 402 AI crawler tollbooth, signed x402/pass token verifier, Worker platform core, and WCAG AA UI kit",
+  "license": "UNLICENSED",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "node --test packages/*/test/*.test.js tests/*.test.mjs"
+  }
+}

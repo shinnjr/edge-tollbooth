@@ -1,0 +1,11 @@
+{
+  "name": "@edge-tollbooth/platform-core",
+  "version": "1.0.0",
+  "description": "Shared Cloudflare Worker primitives for auth, D1 retries, R2 JSON, and /api/v1/health",
+  "type": "module",
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "license": "UNLICENSED"
+}

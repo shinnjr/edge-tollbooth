@@ -1,0 +1,11 @@
+{
+  "name": "@edge-tollbooth/edge-gate",
+  "version": "1.0.0",
+  "description": "Domain-agnostic Cloudflare Worker HTTP 402 AI crawler tollbooth and HMAC pass token primitives.",
+  "type": "module",
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "license": "UNLICENSED"
+}

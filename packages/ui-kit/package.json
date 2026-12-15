@@ -1,0 +1,11 @@
+{
+  "name": "@edge-tollbooth/ui-kit",
+  "version": "1.0.0",
+  "description": "High-contrast >=18px accessible UI tokens and HTML primitives",
+  "type": "module",
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "license": "UNLICENSED"
+}
